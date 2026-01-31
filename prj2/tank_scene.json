@@ -1,0 +1,230 @@
+{
+  "name": "Tank",
+  "type": "group",
+  "transform": [
+    {"type": "translate", "value": ["-deslocation", "WHEEL_SCALE/2", 0]}
+  ],
+  "children": [
+    {
+      "name": "TankBase",
+      "type": "group",
+      "transform": [
+        {"type": "translate", "value": ["CANNON_FULLPIPE_OFFSET/3", 0, 0]}
+      ],
+      "children": [
+        {"name": "BottomPart", "type": "geometry", "shape": "CUBE", "color": [0.55, 0.51, 0.30], "transform": [
+            {"type": "translate", "value": [0, "BOTTOM_FLOOR_HEIGHT", 0]},
+            {"type": "scale", "value": ["BOTTOM_LENGTH", "BOTTOM_HEIGHT", "BOTTOM_WIDTH"]}
+        ]},
+        {"name": "BackPart", "type": "geometry", "shape": "CYLINDER", "color": [0.45, 0.6, 0.35], "transform": [
+            {"type": "translate", "value": ["BOTTOM_LENGTH/1.75", "BOTTOM_FLOOR_HEIGHT", 0]},
+            {"type": "rotateX", "value": -90},
+            {"type": "scale", "value": ["BACK_LENGTH", "BOTTOM_WIDTH", "BOTTOM_HEIGHT"]}
+        ]},
+        {
+          "name": "ExhaustAssembly",
+          "type": "group",
+          "transform": [
+            {"type": "translate", "value": ["BOTTOM_LENGTH/1.22", "BOTTOM_FLOOR_HEIGHT*1.5", 0]}
+          ],
+          "children": [
+            {"name": "ExhaustPart1", "type": "geometry", "shape": "TORUS", "color": [0.3, 0.3, 0.3], "transform": [
+                {"type": "scale", "value": ["EXHAUST_LENGTH", "EXHAUST_HEIGHT", "EXHAUST_LENGTH"]}
+            ]},
+            {"name": "ExhaustPart2", "type": "geometry", "shape": "TORUS", "color": [0.3, 0.3, 0.3], "transform": [
+                {"type": "translate", "value": ["-EXHAUST_HEIGHT/7.5", "-EXHAUST_HEIGHT/3.75", 0]},
+                {"type": "rotateZ", "value": -45},
+                {"type": "scale", "value": ["EXHAUST_LENGTH", "EXHAUST_HEIGHT", "EXHAUST_LENGTH"]}
+            ]},
+            {"name": "ExhaustPart3", "type": "geometry", "shape": "TORUS", "color": [0.3, 0.3, 0.3], "transform": [
+                {"type": "translate", "value": ["-EXHAUST_HEIGHT/3", "-EXHAUST_HEIGHT/3", 0]},
+                {"type": "rotateZ", "value": -90},
+                {"type": "scale", "value": ["EXHAUST_LENGTH", "EXHAUST_HEIGHT", "EXHAUST_LENGTH"]}
+            ]}
+          ]
+        },
+        {"name": "Cover", "type": "geometry", "shape": "CUBE", "color": [0.294, 0.325, 0.125], "transform": [
+            {"type": "translate", "value": ["BOTTOM_LENGTH/3.50", "COVER_FLOOR_HEIGHT", 0]},
+            {"type": "scale", "value": ["COVER_LENGTH", "COVER_HEIGHT", "COVER_LENGTH"]}
+        ]},
+        
+        {
+          "name": "WheelsAndCovers",
+          "type": "group",
+          "children": [
+            {"name": "UpCover_L", "type": "geometry", "shape": "CUBE", "color": [0.385, 0.357, 0.210], "transform": [
+                {"type": "translate", "value": ["WHEEL_SCALE*0.48", "WHEEL_SCALE*0.9", "-WHEEL_SCALE*1.65"]},
+                {"type": "scale", "value": ["UP_COVER_LENGTH", "UP_COVER_HEIGHT", "UP_COVER_WIDT"]}
+            ]},
+            {"name": "UpCover_R", "type": "geometry", "shape": "CUBE", "color": [0.385, 0.357, 0.210], "transform": [
+                {"type": "translate", "value": ["WHEEL_SCALE*0.48", "WHEEL_SCALE*0.9", "WHEEL_SCALE*1.65"]},
+                {"type": "scale", "value": ["UP_COVER_LENGTH", "UP_COVER_HEIGHT", "UP_COVER_WIDT"]}
+            ]},
+            
+            {
+              "name": "DownCover_L",
+              "type": "group",
+              "transform": [
+                {"type": "translate", "value": ["WHEEL_SCALE*0.48", 0, "-WHEEL_SCALE*1.65"]}
+              ],
+              "children": [
+                {"name": "DCP1", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": [0, "-WHEEL_SCALE/2.1", 0]}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P1", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_1", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*2.85", "-WHEEL_SCALE/3", 0]}, {"type": "rotateZ", "value": 35}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_2", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*2.94", "WHEEL_SCALE/1.85", 0]}, {"type": "rotateZ", "value": -60}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_3", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*3.07", "WHEEL_SCALE/15", 0]}, {"type": "rotateZ", "value": -90}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_4", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*2.85", "-WHEEL_SCALE/3", 0]}, {"type": "rotateZ", "value": -35}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_5", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*2.94", "WHEEL_SCALE/1.85", 0]}, {"type": "rotateZ", "value": 60}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCP2_6", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*3.07", "WHEEL_SCALE/15", 0]}, {"type": "rotateZ", "value": -90}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]}
+              ]
+            },
+            {
+              "name": "DownCover_R",
+              "type": "group",
+              "transform": [
+                {"type": "translate", "value": ["WHEEL_SCALE*0.48", 0, "WHEEL_SCALE*1.65"]}
+              ],
+              "children": [
+                {"name": "DCRP1", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": [0, "-WHEEL_SCALE/2.1", 0]}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P1", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_1", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*2.85", "-WHEEL_SCALE/3", 0]}, {"type": "rotateZ", "value": 35}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_2", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*2.94", "WHEEL_SCALE/1.85", 0]}, {"type": "rotateZ", "value": -60}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_3", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["WHEEL_SCALE*3.07", "WHEEL_SCALE/15", 0]}, {"type": "rotateZ", "value": -90}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_4", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*2.85", "-WHEEL_SCALE/3", 0]}, {"type": "rotateZ", "value": -35}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_5", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*2.94", "WHEEL_SCALE/1.85", 0]}, {"type": "rotateZ", "value": 60}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]},
+                {"name": "DCRP2_6", "type": "geometry", "shape": "CUBE", "color": [0.275, 0.255, 0.150], "transform": [{"type": "translate", "value": ["-WHEEL_SCALE*3.07", "WHEEL_SCALE/15", 0]}, {"type": "rotateZ", "value": -90}, {"type": "scale", "value": ["DOWN_COVER_LENGTH_P2", "DOWN_COVER_HEIGHT", "UP_COVER_WIDT"]}]}
+              ]
+            },
+            
+            {
+              "name": "WheelsAssembly",
+              "type": "group",
+              "transform": [
+                {"type": "rotateX", "value": 90}
+              ],
+              "children": [
+                {
+                  "name": "WheelWithScrewsModel",
+                  "type": "group",
+                  "transform": [{"type": "rotateY", "value": ["(360*deslocation)/(Math.PI*WHEEL_SCALE)"]}],
+                  "children": [
+                    {"name": "Wheel_Geometry", "type": "geometry", "shape": "CYLINDER", "color": [0.15, 0.15, 0.15], "transform": [
+                        {"type": "translate", "value": [0, "WHEEL_SCALE*1.65", 0]},
+                        {"type": "scale", "value": ["WHEEL_SCALE", "WHEEL_SCALE", "WHEEL_SCALE"]}
+                    ]},
+                    {"name": "Screw_TR", "type": "geometry", "shape": "CUBE", "color": [0.75, 0.75, 0.69], "transform": [
+                        {"type": "translate", "value": ["SCREW_SCALE", "WHEEL_SCALE*1.65", "SCREW_SCALE"]},
+                        {"type": "scale", "value": ["SCREW_SCALE", "SCREW_HEIGHT", "SCREW_SCALE"]}
+                    ]},
+                    {"name": "Screw_TL", "type": "geometry", "shape": "CUBE", "color": [0.75, 0.75, 0.69], "transform": [
+                        {"type": "translate", "value": ["-SCREW_SCALE", "WHEEL_SCALE*1.65", "SCREW_SCALE"]},
+                        {"type": "scale", "value": ["SCREW_SCALE", "SCREW_HEIGHT", "SCREW_SCALE"]}
+                    ]},
+                    {"name": "Screw_BR", "type": "geometry", "shape": "CUBE", "color": [0.75, 0.75, 0.69], "transform": [
+                        {"type": "translate", "value": ["SCREW_SCALE", "WHEEL_SCALE*1.65", "-SCREW_SCALE"]},
+                        {"type": "scale", "value": ["SCREW_SCALE", "SCREW_HEIGHT", "SCREW_SCALE"]}
+                    ]},
+                    {"name": "Screw_BL", "type": "geometry", "shape": "CUBE", "color": [0.75, 0.75, 0.69], "transform": [
+                        {"type": "translate", "value": ["-SCREW_SCALE", "WHEEL_SCALE*1.65", "-SCREW_SCALE"]},
+                        {"type": "scale", "value": ["SCREW_SCALE", "SCREW_HEIGHT", "SCREW_SCALE"]}
+                    ]}
+                  ]
+                },
+                
+                {
+                  "name": "WheelsReplication",
+                  "type": "group",
+                  "children": [
+                    
+                    {"name": "Wheel_1_L", "type": "group", "transform": [{"type": "translate", "value": ["0*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", 0, 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_2_L", "type": "group", "transform": [{"type": "translate", "value": ["1*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", 0, 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    
+                    {"name": "Wheel_4_L", "type": "group", "transform": [{"type": "translate", "value": ["3*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", 0, 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_5_L", "type": "group", "transform": [{"type": "translate", "value": ["4*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", 0, 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_6_L", "type": "group", "transform": [{"type": "translate", "value": ["5*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", 0, 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    
+                    {"name": "Wheel_1_R", "type": "group", "transform": [{"type": "translate", "value": ["0*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_2_R", "type": "group", "transform": [{"type": "translate", "value": ["1*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_3_R", "type": "group", "transform": [{"type": "translate", "value": ["2*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_4_R", "type": "group", "transform": [{"type": "translate", "value": ["3*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_5_R", "type": "group", "transform": [{"type": "translate", "value": ["4*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]},
+                    {"name": "Wheel_6_R", "type": "group", "transform": [{"type": "translate", "value": ["5*DIST_BETWEEN_WHEELS-(DIST_BETWEEN_WHEELS*2)", "-WHEEL_SCALE*3.3", 0]}], "children": [{"name": "WheelWithScrews_Instance", "type": "instance", "of": "WheelWithScrewsModel"}]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CannonAssembly",
+      "type": "group",
+      "transform": [
+        {"type": "translate", "value": ["DIST_BETWEEN_WHEELS", "CANNONBASE_FLOOR_HEIGHT", 0]},
+        {"type": "rotateY", "value": "cannonRotation"}
+      ],
+      "children": [
+        {
+          "name": "CannonBaseHexagon",
+          "type": "group",
+          "children": [
+            {"name": "CBPart1", "type": "geometry", "shape": "CUBE", "color": [0.126, 0.151, 0.083], "transform": [{"type": "scale", "value": ["CANNONBASE_LENGTH", "CANNONBASE_HEIGHT", "CANNONBASE_WIDTH"]}]},
+            {"name": "CBPart2", "type": "geometry", "shape": "CUBE", "color": [0.126, 0.151, 0.083], "transform": [{"type": "rotateY", "value": 90}, {"type": "scale", "value": ["CANNONBASE_LENGTH", "CANNONBASE_HEIGHT", "CANNONBASE_WIDTH"]}]},
+            {"name": "CBPart3", "type": "geometry", "shape": "CUBE", "color": [0.126, 0.151, 0.083], "transform": [{"type": "rotateY", "value": 45}, {"type": "scale", "value": ["CANNONBASE_LENGTH", "CANNONBASE_HEIGHT", "CANNONBASE_WIDTH"]}]},
+            {"name": "CBPart4", "type": "geometry", "shape": "CUBE", "color": [0.126, 0.151, 0.083], "transform": [{"type": "rotateY", "value": -45}, {"type": "scale", "value": ["CANNONBASE_LENGTH", "CANNONBASE_HEIGHT", "CANNONBASE_WIDTH"]}]}
+          ]
+        },
+        {"name": "CannonBaseExtra", "type": "geometry", "shape": "CYLINDER", "color": [0.55, 0.51, 0.30], "transform": [
+            {"type": "translate", "value": ["PIPE_SCALE/3", "PIPE_SCALE/3", "PIPE_SCALE"]},
+            {"type": "scale", "value": ["CANNONBASE_WIDTH_EXTRA", "PIPE_SCALE", "CANNONBASE_WIDTH_EXTRA"]}
+        ]},
+        {
+          "name": "CannonTopBaseComplete",
+          "type": "group",
+          "transform": [
+            {"type": "translate", "value": [0, "PIPE_SCALE/9", 0]}
+          ],
+          "children": [
+            {"name": "CTBase", "type": "geometry", "shape": "SPHERE", "color": [0.294, 0.325, 0.125], "transform": [
+                {"type": "scale", "value": ["CANNON_TOPBASE_LENGTH", "CANNON_TOPBASE_HEIGHT", "CANNON_TOPBASE_WIDTH"]}
+            ]},
+            {"name": "CTExtra1", "type": "geometry", "shape": "CYLINDER", "color": [0.3, 0.3, 0.3], "transform": [
+                {"type": "translate", "value": ["PIPE_SCALE/2", "PIPE_SCALE*0.7", 0]},
+                {"type": "rotateZ", "value": -20},
+                {"type": "scale", "value": ["CANNON_TOPBASE_WIDTH_EXTRA", "CANNON_TOPBASE_HEIGHT_EXTRA", "CANNON_TOPBASE_WIDTH_EXTRA"]}
+            ]},
+            {"name": "CTExtra2", "type": "geometry", "shape": "CYLINDER", "color": [0.4, 0.4, 0.4], "transform": [
+                {"type": "translate", "value": ["PIPE_SCALE/1.8", "PIPE_SCALE*0.8", 0]},
+                {"type": "rotateZ", "value": -20},
+                {"type": "scale", "value": ["CANNON_TOPBASE_HEIGHT_EXTRA", "CANNON_TOPBASE_HEIGHT_EXTRA", "CANNON_TOPBASE_HEIGHT_EXTRA"]}
+            ]}
+          ]
+        },
+        {
+          "name": "FullPipe",
+          "type": "group",
+          "transform": [
+            {"type": "translate", "value": ["CANNON_FULLPIPE_OFFSET", "CANNON_FULLPIPE_BASE_HEIGHT", 0]},
+            {"type": "rotateZ", "value": ["90-cannonMovement"]}
+          ],
+          "children": [
+            {"name": "PipeStart", "type": "geometry", "shape": "CYLINDER", "color": [0.198, 0.238, 0.130], "transform": [
+                {"type": "scale", "value": ["PIPESTART_WIDTH", "PIPESTART_HEIGHT", "PIPESTART_WIDTH"]}
+            ]},
+            {"name": "PipeMiddle", "type": "geometry", "shape": "CYLINDER", "color": [0.198, 0.238, 0.130], "transform": [
+                {"type": "translate", "value": [0, "PIPE_OFFSET", 0]},
+                {"type": "scale", "value": ["PIPEMIDDLE_WIDTH", "PIPEMIDDLE_HEIGHT", "PIPEMIDDLE_WIDTH"]}
+            ]},
+            {"name": "PipeJoint", "type": "geometry", "shape": "CYLINDER", "color": [0.198, 0.238, 0.130], "transform": [
+                {"type": "translate", "value": [0, "PIPEJOINT_OFFSET", 0]},
+                {"type": "scale", "value": ["PIPEJOINT_WIDTH", "PIPEJOINT_HEIGHT", "PIPEJOINT_WIDTH"]}
+            ]},
+            {"name": "PipeEnd", "type": "geometry", "shape": "CYLINDER", "color": [0.198, 0.238, 0.130], "transform": [
+                {"type": "translate", "value": [0, "PIPEEND_OFFSET", 0]},
+                {"type": "scale", "value": ["PIPESTART_WIDTH", "PIPEEND_HEIGHT", "PIPESTART_WIDTH"]}
+            ]}
+          ]
+        }
+      ]
+    }
+  ]
+}

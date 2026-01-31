@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Project 02</title>
+        <link rel="stylesheet" href="styles.css">
+        <title>Tank</title>
+        <script type="module" src="./app.js"></script>
+    </head>
+    <body>
+        <canvas id="gl-canvas" width="128" height="128">
+            Oops! Something went wrong!
+        </canvas>
+        <button id="startGameButton" class="startGame start-state">Start Game</button>
+        <div id = "gameDisplay">
+            <div>Points: <span id="hits"></span></div>
+        </div>
+        <div id="bottomKeys">
+            <div><strong>Keys</strong></div>
+            <div>'h' - Toggle this panel</div>
+            <div id="keysContent">
+                <div>'0' - Toggle 1/4 view</div>
+                <div>'1' : Front view</div>
+                <div>'2' : Left view</div>
+                <div>'3' : Top view</div>
+                <div>'4' : 4th view</div>
+                <div>'8' : Toggle 4th view (Oblique vs Axonometric)</div>
+                <div>'9' : Parallel vs Perspective</div>
+                <div>' ' : Toggle wireframe/solid</div>
+                <div>'q' : Move forward</div>
+                <div>'e' : Move backward </div>
+                <div>'w' : Raise Cannon</div>
+                <div>'a' : Lower Cannon</div>
+                <div>'s' : Rotate cabin ccw</div>
+                <div>'d' : Rotate cabin cw</div>
+                <div>'r' : Reset view params</div>
+                <div>'←' : Increase theta</div>
+                <div>'→' : Decrease theta</div>
+                <div>'↑' : Increase gamma</div>
+                <div>'↓' : Decrease gamma</div>
+                <div>'+' : Increase tank size</div>
+                <div>'-' : Decrease tank size</div>
+            </div>
+        </div>
+    </body>
+</html>
