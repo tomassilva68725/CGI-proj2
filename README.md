@@ -14,6 +14,7 @@ The tank uses hierarchical modelling and displays multiple projection types.
 * '4' : 4th view
 * '8' : Toggle 4th view (Oblique vs Axonometric)
 * '9' : Parallel vs Perspective
+* Mouse wheel to zoom in and out
 
 ### Visual efect:
 * ' ' : Toggle wireframe/solid
@@ -36,6 +37,10 @@ The tank uses hierarchical modelling and displays multiple projection types.
 ### Tank size manipulation:
 * '+' : Increase tank size
 * '-' : Decrease tank size
+
+### Tank gameplay
+* Left click on star/end game to start and finish the game mode
+* 'z' : to shoot tomatos
 
 # Some extra images
 <img width="1919" height="1079" alt="Captura de ecrã 2026-02-01 172829" src="https://github.com/user-attachments/assets/00d6f87c-81be-4201-8c63-97f94d28e733" />
